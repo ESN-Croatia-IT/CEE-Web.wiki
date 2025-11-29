@@ -1,0 +1,1 @@
+Croatian Erasmus Event is ESN Croatia's biggest event. It is held two times a year, one during Summer and one during Winter.
