@@ -1,1 +1,3 @@
 Croatian Erasmus Event is ESN Croatia's biggest event. It is held two times a year, one during Summer and one during Winter.
+The Croatian Erasmus Event (CEE) is ESN Croatia's flagship gathering, bringing together 500+ Erasmus students for massive weekend fun of music, partying and relaxing. 
+Annually, CEE is organized once in the summer and once in the winter. Both editions foster lifelong friendships and Croatia's Erasmus community spirit.
